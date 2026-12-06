@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/shaa-mora/","created":"2025-11-10T17:13:00.355-05:00","updated":"2025-10-25T22:34:44.000-04:00"}
+{"dg-publish":true,"permalink":"/np-cs/shaa-mora/","created":"2025-11-10T17:13:00.355-05:00","updated":"2026-09-06T22:50:39.235-04:00","dg-note-properties":{"share":true}}
 ---
 
 
@@ -9,6 +9,6 @@ Kol-lapia and Nigel:
 ![IMG_0714.png](/img/user/Resources/IMG_0714.png)
   
 Marcus:
-![Hero screenshot (19).png](/img/user/Resources/Hero%20screenshot%20(19).png)
+![Clark Provost.png](/img/user/Resources/Clark%20Provost.png)
 
 [[Maps/Map of Dalrrin\|Map of Dalrrin]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/antilla/","created":"2025-11-10T17:13:00.327-05:00","updated":"2026-02-19T21:50:26.031-05:00"}
+{"dg-publish":true,"permalink":"/np-cs/antilla/","created":"2025-11-10T17:13:00.327-05:00","updated":"2026-02-19T21:50:26.031-05:00","dg-note-properties":{"share":true}}
 ---
 
 

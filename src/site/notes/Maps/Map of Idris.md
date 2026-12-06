@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/maps/map-of-idris/","created":"2025-11-10T17:13:00.324-05:00","updated":"2025-11-08T11:22:56.000-05:00"}
+{"dg-publish":true,"permalink":"/maps/map-of-idris/","created":"2025-11-10T17:13:00.324-05:00","updated":"2025-11-08T11:22:56.000-05:00","dg-note-properties":{"share":true}}
 ---
 
 

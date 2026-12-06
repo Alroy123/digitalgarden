@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/stories-of-the-realm/the-blood-of-the-four/","created":"2026-03-14T00:08:53.968-04:00","updated":"2026-03-15T15:05:18.291-04:00"}
+{"dg-publish":true,"permalink":"/stories-of-the-realm/the-blood-of-the-four/","created":"2026-03-14T00:08:53.968-04:00","updated":"2026-03-15T15:05:18.291-04:00","dg-note-properties":{"share":true}}
 ---
 
 

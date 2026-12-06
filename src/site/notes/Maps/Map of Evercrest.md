@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/maps/map-of-evercrest/","created":"2026-06-18T20:18:01.411-04:00","updated":"2026-07-17T14:42:54.047-04:00"}
+{"dg-publish":true,"permalink":"/maps/map-of-evercrest/","created":"2026-06-18T20:18:01.411-04:00","updated":"2026-07-17T14:42:54.047-04:00","dg-note-properties":{"share":true}}
 ---
 
 

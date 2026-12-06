@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/stories-of-the-realm/history-of-the-hastwyck-s/","created":"2026-03-28T09:37:30.438-04:00","updated":"2026-04-02T17:19:02.451-04:00"}
+{"dg-publish":true,"permalink":"/stories-of-the-realm/history-of-the-hastwyck-s/","created":"2026-03-28T09:37:30.438-04:00","updated":"2026-04-02T17:19:02.451-04:00","dg-note-properties":{"share":true}}
 ---
 
 # The Chronicle of the Hastwyck

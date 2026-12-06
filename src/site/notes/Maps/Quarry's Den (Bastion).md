@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/maps/quarry-s-den-bastion/","created":"2026-03-22T09:37:13.189-04:00","updated":"2026-03-22T10:06:29.054-04:00"}
+{"dg-publish":true,"permalink":"/maps/quarry-s-den-bastion/","created":"2026-03-22T09:37:13.189-04:00","updated":"2026-03-22T10:06:29.054-04:00","dg-note-properties":{"share":true}}
 ---
 
 ![815.png](/img/user/Resources/815.png)

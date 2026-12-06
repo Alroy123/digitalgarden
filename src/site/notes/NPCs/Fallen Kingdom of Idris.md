@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/fallen-kingdom-of-idris/","created":"2025-11-10T17:13:00.339-05:00","updated":"2026-04-03T17:50:18.232-04:00"}
+{"dg-publish":true,"permalink":"/np-cs/fallen-kingdom-of-idris/","created":"2025-11-10T17:13:00.339-05:00","updated":"2026-04-03T17:50:18.232-04:00","dg-note-properties":{"share":true}}
 ---
 
 

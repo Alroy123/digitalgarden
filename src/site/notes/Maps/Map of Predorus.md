@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/maps/map-of-predorus/","created":"2026-04-23T18:44:20.787-04:00","updated":"2026-04-23T18:48:23.942-04:00"}
+{"dg-publish":true,"permalink":"/maps/map-of-predorus/","created":"2026-04-23T18:44:20.787-04:00","updated":"2026-04-23T18:48:23.942-04:00","dg-note-properties":{"share":true}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/stories-of-the-realm/the-frightful-four/","created":"2026-04-10T19:07:52.221-04:00","updated":"2026-04-10T19:39:53.870-04:00"}
+{"dg-publish":true,"permalink":"/stories-of-the-realm/the-frightful-four/","created":"2026-04-10T19:07:52.221-04:00","updated":"2026-04-10T19:39:53.870-04:00","dg-note-properties":{"share":true}}
 ---
 
 

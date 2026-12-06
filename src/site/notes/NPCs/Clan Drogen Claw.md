@@ -5,10 +5,10 @@
 
 
 Father: Sigfast Ragnarson:  
-![Sigfast Ragnarson.png](/img/user/Sigfast%20Ragnarson.png)
+![Sigfast Ragnarson.png](/img/user/Resources/Sigfast%20Ragnarson.png)
 
 Step Mother: Loral Ravengaurd:
-![Loral Ravenguard.png](/img/user/Loral%20Ravenguard.png)
+![Loral Ravenguard.png](/img/user/Resources/Loral%20Ravenguard.png)
 
 Sister: Eda Sigfastdottir:
 ![Skuld Copy screenshot.png](/img/user/Resources/Skuld%20Copy%20screenshot.png)

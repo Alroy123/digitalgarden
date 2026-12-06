@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/templars-of-the-divine-hand/","created":"2026-01-18T15:54:20.802-05:00","updated":"2026-01-18T15:55:31.802-05:00"}
+{"dg-publish":true,"permalink":"/np-cs/templars-of-the-divine-hand/","created":"2026-01-18T15:54:20.802-05:00","updated":"2026-01-18T15:55:31.802-05:00","dg-note-properties":{"share":true}}
 ---
 
 

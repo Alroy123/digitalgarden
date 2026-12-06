@@ -1,17 +1,17 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/sango-sho/","created":"2025-11-10T17:13:00.355-05:00","updated":"2025-10-25T22:45:00.000-04:00"}
+{"dg-publish":true,"permalink":"/np-cs/sango-sho/","created":"2025-11-10T17:13:00.355-05:00","updated":"2026-09-06T22:52:36.579-04:00","dg-note-properties":{"share":true}}
 ---
 
 
 [[Realms of Dalrrin/Cities\|Cities]]
 
 Kentoro:
-![Hero screenshot (23).png](/img/user/Resources/Hero%20screenshot%20(23).png)
+![Zolla Toller and Rynona Lonlore.png](/img/user/Resources/Zolla%20Toller%20and%20Rynona%20Lonlore.png)
 Wata:
-![Hero screenshot (20).png](/img/user/Resources/Hero%20screenshot%20(20).png)
+![Risarria Stormcloak.png](/img/user/Resources/Risarria%20Stormcloak.png)
 
 Dyra Kelpweed:
-![Hero screenshot (18).png](/img/user/Resources/Hero%20screenshot%20(18).png)
+![Penelope Graves.png](/img/user/Resources/Penelope%20Graves.png)
 
 **In Prison**
 Avery Kastle:

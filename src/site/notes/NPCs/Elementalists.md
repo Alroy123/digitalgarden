@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/elementalists/","created":"2026-01-18T13:01:40.961-05:00","updated":"2026-01-18T15:30:13.897-05:00"}
+{"dg-publish":true,"permalink":"/np-cs/elementalists/","created":"2026-01-18T13:01:40.961-05:00","updated":"2026-01-18T15:30:13.897-05:00","dg-note-properties":{"share":true}}
 ---
 
 

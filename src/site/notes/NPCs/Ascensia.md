@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/ascensia/","created":"2025-11-10T17:13:00.339-05:00","updated":"2026-02-15T16:52:32.628-05:00"}
+{"dg-publish":true,"permalink":"/np-cs/ascensia/","created":"2025-11-10T17:13:00.339-05:00","updated":"2026-09-06T22:48:10.164-04:00","dg-note-properties":{"share":true}}
 ---
 
 
@@ -9,7 +9,7 @@ Candescents Queen (Siverilla):
 ![IMG_0689.png](/img/user/Resources/IMG_0689.png)
 
 Captain Ikoris:
-![Hero screenshot (17).png](/img/user/Resources/Hero%20screenshot%20(17).png)
+![Trilga Ironbarge.png](/img/user/Resources/Trilga%20Ironbarge.png)
   
 
 Annathadin (High cleric of Lathander):

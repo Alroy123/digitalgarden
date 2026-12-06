@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/the-free-people-of-esokia/","created":"2026-01-18T15:33:08.766-05:00","updated":"2026-01-18T15:55:53.295-05:00"}
+{"dg-publish":true,"permalink":"/np-cs/the-free-people-of-esokia/","created":"2026-01-18T15:33:08.766-05:00","updated":"2026-01-18T15:55:53.295-05:00","dg-note-properties":{"share":true}}
 ---
 
 
