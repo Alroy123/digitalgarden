@@ -4,12 +4,12 @@
 
 
 King Anton Fairfax:
-![King Anton.png](/img/user/King%20Anton.png)
+![King Anton.png](/img/user/Resources/King%20Anton.png)
 Queen Lenore Fairfax: 
-![Queen Lenore.png](/img/user/Queen%20Lenore.png)
+![Queen Lenore.png](/img/user/Resources/Queen%20Lenore.png)
 Prince Marcos Fairfax:
-![Prince Marcos.png](/img/user/Prince%20Marcos.png)
+![Prince Marcos.png](/img/user/Resources/Prince%20Marcos.png)
 Captain Rinehart  (Gold Guard)
-![Captain Rinehart.png](/img/user/Captain%20Rinehart.png)
+![Captain Rinehart.png](/img/user/Resources/Captain%20Rinehart.png)
 Admiral Ketchim (Rose Guard)
-![Admiral Ketchim.png](/img/user/Admiral%20Ketchim.png)
+![Admiral Ketchim.png](/img/user/Resources/Admiral%20Ketchim.png)
